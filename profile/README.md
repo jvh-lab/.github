@@ -4,11 +4,11 @@ Juha Väyrysen projektialusta: uusi projekti syntyy yhdellä komennolla agenttiv
 
 ## Katalogi
 
-| Repo | Tarkoitus | Kerros | Versio | Käyttöönotto |
+| Repo | Tarkoitus | Kerros | Julkaisut | Käyttöönotto |
 |---|---|---|---|---|
-| [project-template](https://github.com/jvh-lab/project-template) | Copier-pohja: menetelmä, agenttisäännöt, visio → PRD → ADR → tiketti, testiportti, CI. Profiilit software (python/none) ja research | projekti | v0.2.0 | `bin\new-project.ps1 -Name … -Purpose …` tai `uvx --from copier==9.19.1 copier copy --trust gh:jvh-lab/project-template <kohde>` |
-| [agent-pipeline](https://github.com/jvh-lab/agent-pipeline) | Moottori: tiketti → toteuttaja → erillinen katselmoija → kuitti → PR → merge, omassa worktreessä | ajo | v0.4.0 | `pwsh -File launch\claude-leaf.ps1 -Repo <projekti> -Leaf <ID> -TaskFile docs\work\<ID>.md` |
-| [agent-foundation](https://github.com/jvh-lab/agent-foundation) | Kerros 1 asentajan perusta (`install/`), kerros 2 skillit ja toimintatieto (`skills/`, `knowledge/`) | kone | v0.2.0 | `.\install.ps1` |
+| [project-template](https://github.com/jvh-lab/project-template) | Copier-pohja projekteille. Profiilit `software`, `research` ja `module`. | projekti | [Tagit](https://github.com/jvh-lab/project-template/tags) | [Pohjan pikakäyttö](https://github.com/jvh-lab/project-template#pikakäyttö) |
+| [agent-pipeline](https://github.com/jvh-lab/agent-pipeline) | Tiketin toimitus erillisen työpuun, testien ja katselmoinnin kautta PR:ksi. | ajo | [Tagit](https://github.com/jvh-lab/agent-pipeline/tags) | [Moottorin käyttö](https://github.com/jvh-lab/agent-pipeline#käyttö) |
+| [agent-foundation](https://github.com/jvh-lab/agent-foundation) | Koneen asennusperusta sekä taito- ja toimintatietokirjasto. | kone | [Tagit](https://github.com/jvh-lab/agent-foundation/tags) | [Asennus ja tarkistus](https://github.com/jvh-lab/agent-foundation#readme) |
 
 Arkistoitu: [work-method](https://github.com/jvh-lab/work-method) ja [agent-baseline](https://github.com/jvh-lab/agent-baseline) (yhdistetty project-templateen 17.10.2026).
 
